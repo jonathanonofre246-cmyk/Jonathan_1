@@ -1,209 +1,59 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plata de Eucalipto</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-<title>La planta de Eucalipto</title>
+        body {
+            background-color: #f0f8f0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
 
-<style>
-* {
-    box-sizing: border-box;
-}
+        h1 {
+            color: #2c6e49;
+            margin-bottom: 20px;
+        }
 
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #eef5e9;
-    color: #24432d;
-}
+        .contenedor {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
 
-header {
-    background: #14532d;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
+        img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
 
-nav {
-    background: #216b3b;
-    padding: 15px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 12px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #c5e9bd;
-}
-
-.hero {
-    text-align: center;
-    padding: 30px;
-}
-
-.hero img {
-    width: 85%;
-    max-width: 750px;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 15px;
-}
-
-section {
-    background: white;
-    margin: 25px;
-    padding: 25px;
-    border-radius: 15px;
-}
-
-h2 {
-    color: #176b38;
-    text-align: center;
-}
-
-.galeria {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-
-.galeria img {
-    width: 280px;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 12px;
-}
-
-.boton {
-    display: inline-block;
-    background: #176b38;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 20px;
-    text-decoration: none;
-}
-
-footer {
-    background: #14532d;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-</style>
+        p {
+            color: #40916c;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+    </style>
 </head>
-
 <body>
-
-<header>
-    <h1> EL EUCALIPTO </h1>
-    <p>Conociendo una planta de gran importancia natural</p>
-</header>
-
-<nav>
-    <a href="#inicio">Inicio</a>
-    <a href="#caracteristicas">Características</a>
-    <a href="#beneficios">Beneficios</a>
-    <a href="#galeria">Galería</a>
-</nav>
-
-<div class="hero" id="inicio">
-
-    <img
-    src="https://commons.wikimedia.org/wiki/Special:FilePath/Eucalipto%20(Eucalyptus%20globulus).jpg"
-    alt="Árbol de eucalipto">
-
-    <h2>¿Qué es el eucalipto?</h2>
-
-    <p>
-    El eucalipto es un árbol originario de Australia.
-    Pertenece a la familia Myrtaceae y es conocido
-    por su rápido crecimiento y su aroma característico.
-    </p>
-
-    <a href="#caracteristicas" class="boton">
-    Conocer más
-    </a>
-
-</div>
-
-<section id="caracteristicas">
-
-    <h2>Características del eucalipto</h2>
-
-    <ul>
-        <li>Su nombre científico es Eucalyptus globulus.</li>
-        <li>Es un árbol de hoja perenne.</li>
-        <li>Puede alcanzar grandes alturas.</li>
-        <li>Sus hojas son alargadas y aromáticas.</li>
-        <li>Su corteza puede desprenderse en algunas especies.</li>
-        <li>Sus flores suelen ser blancas o crema.</li>
-    </ul>
-
-</section>
-
-<section id="beneficios">
-
-    <h2>Beneficios y usos</h2>
-
-    <ul>
-        <li>Se utiliza para producir papel.</li>
-        <li>Su madera tiene usos industriales.</li>
-        <li>Su aceite se utiliza en productos aromáticos.</li>
-        <li>Se cultiva en jardines y espacios naturales.</li>
-        <li>Es importante para diferentes actividades económicas.</li>
-    </ul>
-
-</section>
-
-<section id="galeria">
-
-    <h2>Galería de imágenes</h2>
-
-    <div class="galeria">
-
-        <img
-        src="https://commons.wikimedia.org/wiki/Special:FilePath/Eucalyptus_globulus_mexico2017.jpg"
-        alt="Eucalipto en México">
-
-        <img
-        src="https://commons.wikimedia.org/wiki/Special:FilePath/Starr_051123-5467_Eucalyptus_globulus.jpg"
-        alt="Hojas y flores de eucalipto">
-
-        <img
-        src="https://commons.wikimedia.org/wiki/Special:FilePath/Eucalyptus_Globulus.jpg"
-        alt="Ilustración botánica del eucalipto">
-
+    <div class="contenedor">
+        <h1>🌿 Plata de Eucalipto</h1>
+        
+        <!-- Imagen de eucalipto -->
+        <img src="https://images.unsplash.com/photo-1587819324472-3c514044a624?w=600" alt="Plata de Eucalipto">
+        
+        <p>El eucalipto es un árbol maravilloso conocido por sus propiedades medicinales, su aroma refrescante y su hermoso follaje. Sus hojas se utilizan para hacer infusiones, aceites esenciales y mucho más.</p>
     </div>
-
-</section>
-
-<section>
-
-    <h2>Importancia de cuidar los árboles</h2>
-
-    <p>
-    Los árboles son importantes para los ecosistemas.
-    Debemos protegerlos, cuidar los bosques y evitar
-    la tala irresponsable.
-    </p>
-
-</section>
-
-<footer>
-
-    <h3> Proyecto escolar: El Eucalipto</h3>
-
-    <p>La naturaleza es vida, cuidemos nuestro planeta.</p>
-
-</footer>
-
 </body>
 </html>
