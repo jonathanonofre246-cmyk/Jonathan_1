@@ -3,57 +3,158 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plata de Eucalipto</title>
+    <title>La planta de eucalipto</title>
+
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         body {
-            background-color: #f0f8f0;
             font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eef5ed;
+            color: #304638;
+        }
+
+        header {
+            background-color: #315b46;
+            color: white;
             text-align: center;
-            padding: 30px;
+            padding: 35px;
         }
 
-        h1 {
-            color: #2c6e49;
-            margin-bottom: 20px;
+        header h1 {
+            font-size: 40px;
         }
 
-        .contenedor {
-            max-width: 800px;
-            margin: 0 auto;
+        nav {
+            background-color: #527d64;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        section {
             background: white;
-            padding: 30px;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin: 25px auto;
+            padding: 25px;
+            max-width: 900px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #cccccc;
+        }
+
+        h2 {
+            color: #315b46;
         }
 
         img {
             width: 100%;
-            max-width: 500px;
-            border-radius: 10px;
-            margin: 20px 0;
+            max-width: 600px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 12px;
         }
 
-        p {
-            color: #40916c;
-            font-size: 18px;
-            line-height: 1.6;
+        footer {
+            background-color: #315b46;
+            color: white;
+            text-align: center;
+            padding: 20px;
         }
     </style>
 </head>
+
 <body>
-    <div class="contenedor">
-        <h1>🌿 Plata de Eucalipto</h1>
-        
-        <!-- Imagen de eucalipto -->
-        <img src="https://images.unsplash.com/photo-1587819324472-3c514044a624?w=600" alt="Plata de Eucalipto">
-        
-        <p>El eucalipto es un árbol maravilloso conocido por sus propiedades medicinales, su aroma refrescante y su hermoso follaje. Sus hojas se utilizan para hacer infusiones, aceites esenciales y mucho más.</p>
-    </div>
+
+<header>
+    <h1>🌿 La planta de eucalipto 🌿</h1>
+    <p>Conociendo sus características, beneficios y cuidados</p>
+</header>
+
+<nav>
+    <a href="#origen">Origen</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#cuidados">Cuidados</a>
+</nav>
+
+<section id="origen">
+    <h2>¿Qué es el eucalipto?</h2>
+    <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc"
+         alt="Hojas verdes de eucalipto">
+
+    <p>
+        El eucalipto es un árbol originario principalmente de Australia.
+        Pertenece al género Eucalyptus y existen numerosas especies.
+        Es conocido por su aroma característico y sus hojas alargadas.
+        Actualmente se encuentra en diferentes partes del mundo.
+    </p>
+</section>
+
+<section id="caracteristicas">
+    <h2>Características del eucalipto</h2>
+    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b"
+         alt="Árboles en un bosque">
+
+    <ul>
+        <li>Es un árbol que puede alcanzar grandes alturas.</li>
+        <li>Sus hojas tienen un aroma intenso.</li>
+        <li>Su corteza puede desprenderse en algunas especies.</li>
+        <li>Sus flores producen néctar para los insectos.</li>
+        <li>Crece rápidamente en condiciones adecuadas.</li>
+    </ul>
+</section>
+
+<section id="beneficios">
+    <h2>Beneficios y usos</h2>
+    <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108"
+         alt="Plantas y productos naturales">
+
+    <p>
+        El eucalipto tiene diferentes usos. Su madera se utiliza
+        en la fabricación de papel y otros productos. De sus hojas
+        se obtiene un aceite esencial que se utiliza en algunos
+        productos aromáticos y medicinales.
+    </p>
+
+    <p>
+        También es importante para algunos ecosistemas, ya que sus
+        flores proporcionan alimento a abejas y otros polinizadores.
+    </p>
+</section>
+
+<section id="cuidados">
+    <h2>Cuidados del eucalipto</h2>
+    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+         alt="Naturaleza y árboles">
+
+    <ul>
+        <li>Necesita suficiente luz solar.</li>
+        <li>Se desarrolla mejor en suelos con buen drenaje.</li>
+        <li>Debe recibir agua durante su establecimiento.</li>
+        <li>Necesita espacio suficiente para crecer.</li>
+        <li>Se debe vigilar su crecimiento y evitar plantarlo en lugares inadecuados.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Importancia del eucalipto</h2>
+    <p>
+        El eucalipto es una planta de gran importancia económica
+        y ambiental. Sin embargo, algunas especies pueden consumir
+        mucha agua y convertirse en invasoras. Por eso es importante
+        elegir la especie adecuada y considerar las condiciones
+        ambientales del lugar donde se planta.
+    </p>
+</section>
+
+<footer>
+    <p>🌱 Proyecto escolar: La planta de eucalipto</p>
+    <p>Conocer las plantas nos ayuda a cuidar la naturaleza.</p>
+</footer>
+
 </body>
 </html>
